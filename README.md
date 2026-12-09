@@ -4,6 +4,13 @@ A desktop application for recognizing emotion in speech. It extracts MFCC audio
 features with Librosa and classifies them with a TensorFlow LSTM model. Audio can
 be recorded from a microphone or loaded from a WAV file.
 
+## Preview
+
+<p align="center">
+  <img src="assets/screenshots/app-ready.png" width="49%" alt="Speech Emotion Recognition app ready for audio input">
+  <img src="assets/screenshots/app-result.png" width="49%" alt="App showing a detected emotion with waveform and spectrogram">
+</p>
+
 ## Features
 
 - Record five seconds of audio from a microphone
