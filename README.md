@@ -14,6 +14,16 @@ be recorded from a microphone or loaded from a WAV file.
 The model predicts seven classes: angry, disgust, fear, happy, neutral, sad, and
 surprise.
 
+## Audio input and supported formats
+
+- **Recording:** Record five seconds from a microphone; the app then analyzes
+  the recording.
+- **Upload:** WAV files are the supported, reliable format for audio uploads.
+- **Other formats:** The file picker also allows selecting other files, but MP3,
+  AAC, and other compressed formats are not guaranteed to decode. Support depends
+  on the installed audio decoder and playback codecs; the app does not explicitly
+  convert these formats. Use WAV for reliable results.
+
 ## Requirements
 
 - Python 3.14
@@ -84,5 +94,6 @@ data/TESS/     Locally supplied TESS dataset (not tracked by Git)
 requirements.txt
 ```
 
-Audio capture and WAV writing use `sounddevice` and `wavio`; FFmpeg is not
-required by this application.
+Microphone capture and WAV writing use `sounddevice` and `wavio`. FFmpeg is not
+needed for recording or WAV input, but may be needed by an audio decoder for
+some compressed formats.
